@@ -4,7 +4,7 @@ Projeto Final da disciplina **MC322A — Programação Orientada a Objetos** (In
 
 ## Integrantes do Grupo
 - **Giovanni Schettini Innecco** — RA: 282589 — GitHub: [@giovannisinnecco](https://github.com/giovannisinnecco)
-- **Leonardo Oliveira Bertoli** — RA: 282607 — GitHub: [@1282607-hub](https://github.com/1282607-hub)
+- **Leonardo Oliveira Bertoli** — RA: 282607 — GitHub: [@l282607-hub](https://github.com/1282607-hub)
 - **Rodrigo Soares de Lima** — RA: 197361 — GitHub: [@rodrigosoaresl](https://github.com/rodrigosoaresl)
 
 ## Funcionalidades
