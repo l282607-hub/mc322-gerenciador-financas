@@ -15,6 +15,10 @@ Projeto Final da disciplina **MC322A — Programação Orientada a Objetos** (In
 - Persistência local automática em arquivos CSV (`dados/categorias.csv`, `dados/transacoes.csv` e `dados/limites.csv`);
 - Interface gráfica desktop construída em **Java Swing**.
 
+## Pré-requisitos
+- **Java Development Kit (JDK) 17** (obrigatório);
+- **Gradle** (ou o Gradle Wrapper incluído no projeto).
+
 ## Como Executar e Testar (Gradle)
 
 ### Executar a aplicação
